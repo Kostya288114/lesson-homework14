@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+  </head>
+  <body>
+    <header>
+
+    </header>
+    <main>
+      <!-- Задача 4 -->
+      <!-- Дано масив хлопців і дівчат вивести всі можливі комбінації для танців з хлопців і дівчат. -->
+
+      <script>
+        
+        const websites = [
+          {
+            companyNames: ["TechVision", "FutureSoft"],
+            owner: "Іван Петренко",
+            sponsors: [
+              {
+                lastName: "Шевченко",
+                firstName: "Олег",
+                investment: 50000
+              },
+              {
+                lastName: "Коваленко",
+                firstName: "Марія",
+                investment: 30000
+              }
+            ],
+            releaseYear: 2001,
+            websitePrice: 120000
+          },
+
+          {
+            companyNames: ["WebStudioX", "DigitalWave"],
+            owner: "Анна Сидоренко",
+            sponsors: [
+              {
+                lastName: "Бондар",
+                firstName: "Ігор",
+                investment: 40000
+              }
+            ],
+            releaseYear: 2004,
+            websitePrice: 95000
+          },
+
+          {
+            companyNames: ["CodeMaster", "SoftLine"],
+            owner: "Олександр Мельник",
+            sponsors: [
+              {
+                lastName: "Ткаченко",
+                firstName: "Віктор",
+                investment: 70000
+              },
+              {
+                lastName: "Левченко",
+                firstName: "Світлана",
+                investment: 25000
+              }
+            ],
+            releaseYear: 2007,
+            websitePrice: 150000
+          },
+
+          {
+            companyNames: ["CreativeSite", "NextGenWeb"],
+            owner: "Наталія Іваненко",
+            sponsors: [
+              {
+                lastName: "Гриценко",
+                firstName: "Андрій",
+                investment: 60000
+              },
+              {
+                lastName: "Савченко",
+                firstName: "Юлія",
+                investment: 45000
+              }
+            ],
+            releaseYear: 2009,
+            websitePrice: 200000
+          }
+        ]
+
+        // 1. загальну вартість усіх сайтів
+
+        // const sum = websites.reduce(
+        //   (prevSum, site) => prevSum + site.websitePrice, 0
+        // )
+        
+        // document.write(`sum : ${sum}`)
+
+        // =====================================================
+
+        // 2. кількість сайтів, що було зроблено між 2000 та 2009 рр.
+
+        // const siteBetween2000And2009 = websites.reduce (
+        //   (prevCount, site) => (site.releaseYear > 2000 && site.releaseYear < 2009 ? prevCount=prevCount+1 : prevCount), 0
+        // )
+
+        // document.write(`Кількість сайтів, що було зроблено між 2000 та 2009 рр.: ${siteBetween2000And2009}`)
+        
+
+        // =====================================================
+
+        // 3. кількість сайтів, де сума спонсорських вкладень була більшою за 100000
+
+        // const investmentsCountMoreThan100000 = websites.reduce (
+        //   (prevCount, site) => (site.sponsors.investment > 100000 ? prevCount=prevCount+1 : prevCount), 0
+        // )
+
+        // document.write(`Кількість сайтів, де сума спонсорських вкладень була більшою за 100000 : ${investmentsCountMoreThan100000}`)
+        
+
+        // =====================================================
+
+        // 4) створити загальний список усіх спонсорів (поки можуть повторюватись, просто зібрати усі у масив)
+
+        // const sponsorsArray = websites.flatMap(
+        //   (site) => site.sponsors || []
+        // )
+
+        // console.log(sponsorsArray)
+        
+        // =====================================================
+
+        // 5) знайти рік, коли прибуток був найбільшим
+
+        // const bestProfitYear = websites.reduce(
+        //   (bestProfit, site) => site.websitePrice > bestProfit.websitePrice ? site : bestProfit
+        // )
+
+        // document.write(`Year which had the best profit : ${bestProfitYear.releaseYear}`)
+        
+        
+        // =====================================================
+
+        // 6) упорядкувати список за спаданням прибутку
+
+        // const profitList = websites.sort(
+        //   (a,b) => b.websitePrice - a.websitePrice
+        // )
+
+        // console.log(profitList)
+        
+        
+        // =====================================================
+
+        // 7) Створити 2 окремих списки з копіями об’єктів, що містять сайти з вартість до 10000 і більше 10000
+
+        // const listLessThan1000 = websites.filter(
+        //   (site) => site.websitePrice < 10000
+        // )
+        // console.log(listLessThan1000)
+
+        // const listMoreThan1000 = websites.filter(
+        //   (site) => site.websitePrice > 10000
+        // )
+        // console.log(listMoreThan1000)
+
+        // Буде створений тільки другий список, тому що всі websitePrice > 10000.
+        
+        
+        
+        // =====================================================
+
+        
+
+
+
+      </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
